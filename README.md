@@ -1,11 +1,5 @@
 
- - Arduino Uno
- - MG90S Servo
- - BAttery 9v
- - Voltage Regulator 6v
- - Breadboard
- - Jumper Wires
- - Robotic Hand
+
 
  ## Software # Robotics Hand Control Through Computer Vision
 
@@ -19,6 +13,13 @@ Specifications
  - Arduino
  - Visual Studio Code
  - Fritzing
+ - Arduino Uno
+ - MG90S Servo
+ - BAttery 9v
+ - Voltage Regulator 6v
+ - Breadboard
+ - Jumper Wires
+ - Robotic Hand
  
 
 
